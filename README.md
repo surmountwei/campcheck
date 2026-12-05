@@ -2,13 +2,19 @@
 
 A small, bilingual pre-trip check for overnight camping. A packed item is not necessarily a verified setup.
 
-**Try in 30 seconds:** download `index.html` from this repo and open it locally (no install), or run the source as described below. Load the cool-and-damp example. Ground insulation is “Verify” because an inflatable pad is packed but its R-value is missing. Enter 2.5 against the example target of 3.0, then enter 3.0 and compare the evidence. Switch to “Rainy pivot” to see an enclosed stove setup surface at the top.
+**[Try Campcheck online](https://surmountwei.github.io/campcheck/)** · No sign-in or install.
+
+**Try in 30 seconds:** Open the “Cool & damp” example. Ground insulation is “Verify” because an inflatable pad is packed but its R-value is missing. Enter 2.5 against the example target of 3.0, then enter 3.0 and compare the evidence. Switch to “Rainy pivot” to see an enclosed stove setup surface at the top.
 
 ## User insight
 
 Before a trip, the hard questions are often dependencies, not missing products: Can the listed pot sit safely on that stove? Is the _least insulated_ sleeping pad verified, not just the one whose label is easiest to find? Are there plans for cooking if it rains? Campcheck separates a true gap from a missing fact, ranks actions before confirmations, and exposes the input behind each result. These are design hypotheses, not claims of user research.
 
 ## Run locally
+
+**Offline:** Download [`index.html`](index.html) and open it directly in your browser.
+
+**Source and tests:** Download and extract [`Campcheck-public.zip`](Campcheck-public.zip), then run these commands inside the extracted `campcheck-public/` folder.
 
 - Python 3: `python3 -m http.server 8000 --directory dist`, then visit `http://localhost:8000`.
 - Or deploy the contents of `dist/` to a static host. No build or dependencies.
@@ -33,6 +39,5 @@ These are planned experiments. The current demo does not call Grok, sync a group
 ## Contents
 
 - `index.html`: standalone offline demo, including the illustration.
-- `dist/`: responsive demo and generated editorial hero.
-- `tests/`: regression tests for example states and boundary behavior.
+- `Campcheck-public.zip`: source archive containing `dist/` (demo and illustration) and `tests/` (rule regression tests).
 - `GROK-EVAL.md`: planned and unrun model evaluation.
